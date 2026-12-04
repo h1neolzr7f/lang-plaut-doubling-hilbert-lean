@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.34.1-blue.svg)](https://lean-lang.org/)
 [![Dual-Kernel Verified](https://img.shields.io/badge/Verified-Lean4%20%2B%20Rust%20nanoda__bin-brightgreen.svg)](reports/palomar_audit.json)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24813579.svg)](https://doi.org/10.5281/zenodo.24813579)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
 Complete, self-contained, **dual-kernel verified** Lean 4.34.1 + Mathlib formalization answering the **Lang–Plaut (2001) open problem** negatively, together with a completely differentiation-free proof architecture, a **30.9× sharper doubling constant**, and an unconditional compact Hilbert-space obstruction.
