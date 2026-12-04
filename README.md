@@ -1,5 +1,6 @@
 # A Differentiation-Free, Dual-Kernel Verified Counterexample to the Lang–Plaut Problem with Sharpened Doubling Constants
 
+[![Lean 4.34.1 & Python CI](https://github.com/h1neolzr7f/lang-plaut-doubling-hilbert-lean/actions/workflows/lean_ci.yml/badge.svg)](https://github.com/h1neolzr7f/lang-plaut-doubling-hilbert-lean/actions/workflows/lean_ci.yml)
 [![Lean 4](https://img.shields.io/badge/Lean-4.34.1-blue.svg)](https://lean-lang.org/)
 [![Dual-Kernel Verified](https://img.shields.io/badge/Verified-Lean4%20%2B%20Rust%20nanoda__bin-brightgreen.svg)](reports/palomar_audit.json)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24813579.svg)](https://doi.org/10.5281/zenodo.24813579)
@@ -66,3 +67,13 @@ python3 scripts/probe_lang_plaut.py
 **Litang Academic Club (理塘学术俱乐部)**: litangking (corresponding author: `dinglitangking@gmail.com`), yv bian, hanhai bei, freeman, 12gg, YAN SANG, JKLORI, zorda, and Jasm1ne. Full ORCID metadata is provided in [CITATION.cff](CITATION.cff) and [.zenodo.json](.zenodo.json).
 
 *AI-assistance disclosure:* Proof engineering, constant sharpening, Lean 4 formalization, and manuscript drafting were carried out with AI assistance and verified end-to-end by both the Lean 4.34.1 kernel and the independent Rust `nanoda_bin` kernel.
+
+## For Reviewers & Automated Agents (Machine-Readable Verification)
+
+- **Independent CI Build & Axiom Audit**: [GitHub Actions (`lean_ci.yml`)](https://github.com/h1neolzr7f/lang-plaut-doubling-hilbert-lean/actions/workflows/lean_ci.yml) rebuilds `LangPlaut` and `Solution` on clean `ubuntu-latest` against pinned [`lake-manifest.json`](lake-manifest.json) (`mathlib v4.34.1`, rev `d13f23b723b8a846827a245b89c10fc7d3f11612`), audits zero `sorry`/`native_decide`, checks `#print axioms` (`propext`, `Classical.choice`, `Quot.sound` only), and runs [`scripts/probe_lang_plaut.py`](scripts/probe_lang_plaut.py).
+- **Zero-TCB Formal Statements**: [`Challenge.lean`](Challenge.lean) (3 pure-Mathlib theorems) vs. [`Solution.lean`](Solution.lean); dual-kernel audit (`Lean 4.34.1` + Rust `nanoda_bin`) recorded in [`reports/palomar_audit.json`](reports/palomar_audit.json).
+- **Direct Preprint & DOI Verification (Agent-Friendly, No Browser PoW Gate)**:
+  - Zenodo public JSON API: `https://zenodo.org/api/records/24813579` (Concept DOI `10.5281/zenodo.24813578`)
+  - Zenodo record page: `https://zenodo.org/records/24813579`
+  - GitHub Release & PDF mirror: `https://github.com/h1neolzr7f/lang-plaut-doubling-hilbert-lean/releases/tag/v1.0.0`
+  - Full Club Catalog (`llms.txt`): `https://h1neolzr7f.github.io/litang-academic-club/llms.txt`
